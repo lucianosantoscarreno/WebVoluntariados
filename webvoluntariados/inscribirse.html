@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voluntariados en Uruguay</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" type="image/png" href="logosinfondo.png">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <div class="logo">
+      <img src="logosinfondo.png" alt="Logo" />
+      <span>Tu granito de arena</span>
+    </div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="sobre.html">Sobre nosotros</a>
+      <a href="voluntariados.html">Voluntariados</a>
+      <a href="sumate.html" class="btn-header">Súmate</a>
+    </nav>
+  </header>
+
+  <!-- Formulario para voluntarios -->
+  <section style="max-width: 700px; margin: 40px auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 3px 7px rgba(0,0,0,0.1);">
+    <h1 style="color:#005A29; margin-bottom: 25px;">¿Quieres participar de un voluntariado?</h1>
+    <p style="font-size: 1.1rem; margin-bottom: 20px;">
+      Completá el siguiente formulario para inscribirte en el voluntariado deseado.
+    </p>
+
+    <form action="registrar.php" method="POST">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="voluntariado">Voluntariado</label>
+      <select id="voluntariado" name="voluntariado" required>
+        <option value="">-- Seleccioná --</option>
+        <option>Vida Silvestre</option>
+        <option>Damas Rosadas</option>
+        <option>Huellas Uruguay</option>
+        <option>Permacultura y ecología</option>
+      </select>
+
+      <label for="departamento">Departamento</label>
+      <input type="text" id="departamento" name="departamento" required />
+
+      <label for="contacto">Número de contacto</label>
+      <input type="text" id="contacto" name="contacto" required />
+
+      <button type="submit">Publicar inscripción</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Contacto</h4>
+
+        <div class="contactofooter">
+          <img class="logoscontacto" src="ubicacion.jpg" alt=""><span>Av. Solidaridad 123, Montevideo, Uruguay</span>
+        </div>
+
+        <div class="contactofooter">
+          <img class="logoscontacto" src="gmail.png" alt=""><span>tugranitodearena@gmail.com</span>
+        </div>
+
+        <div class="contactofooter">
+          <img class="logoscontacto" src="contacto.jpg" alt=""><span>+598 123 456 789</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 Tu granito de arena - Todos los derechos reservados
+    </div>
+  </footer>
+</body>
+</html>
